@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytorch-minimize
-  version: "0.1.1"
+  version: "0.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: c8cc1964dc0b514c4d8aa4e1a8b6798ad2b49154155576f95b5463e552e5abfa
+  sha256: 24684be575ca4bbd7dbd68b80b8a9bcb4c1446ecefd46ee21435cd2abea125f1
 
 build:
   number: 0
@@ -27,8 +27,7 @@ requirements:
     - python >=${{ python_min }}
     - numpy >=1.18.0
     - scipy >=1.6
-    - pytorch >=1.9.0
-
+    - pytorch >=2.0.0
 tests:
   - python:
       imports:
